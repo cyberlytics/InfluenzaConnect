@@ -1,18 +1,6 @@
 # BCN-2024SS-TeamWeiss-InfluenzaConnect
 InfluenzaConnect: Strategische Vernetzung von Unternehmen und Influencern
 
-## Organisatorisches
-**Zeiteinteilung bis zum Ende der ModA-Phase - jeden Montag in BBB:**\
-Rot	14:00	14:15\
-Grün	14:20	14:35\
-Blau	14:00	14:55\
-**Weiß	15:00	15:15**\
-Gelb	15:20	15:35\
-Cyan	15:40	15:55\
-
-
-
-
 
 ## Anleitung
 > [!NOTE]
